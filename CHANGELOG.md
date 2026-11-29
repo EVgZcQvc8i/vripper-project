@@ -1,5 +1,43 @@
 # Changelog
 
+## [8.0.0](https://github.com/EVgZcQvc8i/vripper-project/compare/7.1.0...8.0.0) (2026-11-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* App automation ([#373](https://github.com/EVgZcQvc8i/vripper-project/issues/373))
+* App overhaul ([#359](https://github.com/EVgZcQvc8i/vripper-project/issues/359))
+
+### Features
+
+* add android client ([10de718](https://github.com/EVgZcQvc8i/vripper-project/commit/10de718dd0b5e0eace3b6963fec80993f8d6dd4c))
+* add android client ([fb23f9a](https://github.com/EVgZcQvc8i/vripper-project/commit/fb23f9ad05f984636c251b6d4d86decad1a7cbc1))
+* add android client ([41323e6](https://github.com/EVgZcQvc8i/vripper-project/commit/41323e640ed808efdae683edee39648b295b6084))
+* App automation ([#373](https://github.com/EVgZcQvc8i/vripper-project/issues/373)) ([e871a54](https://github.com/EVgZcQvc8i/vripper-project/commit/e871a5420e650e0121f00fd8a262792da14d53fb)), closes [#369](https://github.com/EVgZcQvc8i/vripper-project/issues/369)
+* App overhaul ([#359](https://github.com/EVgZcQvc8i/vripper-project/issues/359)) ([8815fda](https://github.com/EVgZcQvc8i/vripper-project/commit/8815fda8865cd59ba64d3a8e53f3ea6646d5db13)), closes [#357](https://github.com/EVgZcQvc8i/vripper-project/issues/357)
+* **core:** add Organize by site option ([5ebaa42](https://github.com/EVgZcQvc8i/vripper-project/commit/5ebaa42413a0e08a63f249fc10839d5cde8bb638)), closes [#335](https://github.com/EVgZcQvc8i/vripper-project/issues/335)
+* GUI enhancements ([#365](https://github.com/EVgZcQvc8i/vripper-project/issues/365)) ([acff379](https://github.com/EVgZcQvc8i/vripper-project/commit/acff379e6c6b6caf8a3c712c742ba6a1880ec822)), closes [#362](https://github.com/EVgZcQvc8i/vripper-project/issues/362)
+* **gui:** build a lightweight gui library ([da43823](https://github.com/EVgZcQvc8i/vripper-project/commit/da4382391c46da309258a20825fb19111fcbbd35))
+* **gui:** fields grid alignment ([4f58422](https://github.com/EVgZcQvc8i/vripper-project/commit/4f58422852e194477ea477b80fbb936db02f8f2b))
+* **gui:** prefer native image decoder ([d91b4ef](https://github.com/EVgZcQvc8i/vripper-project/commit/d91b4efd72b0fe2c9b4151b17b6a3a1f200019bf))
+* **gui:** ui/ux enhancements ([50f5765](https://github.com/EVgZcQvc8i/vripper-project/commit/50f57652c8b5e8d890736f1d1e42f1e04a54ff8e))
+* log revamp ([e271a0a](https://github.com/EVgZcQvc8i/vripper-project/commit/e271a0a9d16cea053430db4a08105ce924da2ce8))
+* **mobile:** Enhance UX ([77546e4](https://github.com/EVgZcQvc8i/vripper-project/commit/77546e4811a45b461d36fe45fca0d25157700b14))
+* support v2 api ([b7d43b2](https://github.com/EVgZcQvc8i/vripper-project/commit/b7d43b26a7d633879f002deb5a32fb14eaec25a9))
+* support v2 api ([03b649e](https://github.com/EVgZcQvc8i/vripper-project/commit/03b649e52646ef806e17e4b4b36b57d06e9b785e))
+
+
+### Bug Fixes
+
+* **core:** fix case only rename ([684f7bd](https://github.com/EVgZcQvc8i/vripper-project/commit/684f7bde1ff2c475cbe0917f21acf2aef2c945a6)), closes [#273](https://github.com/EVgZcQvc8i/vripper-project/issues/273)
+* **core:** fix sanitize function ([4c901b0](https://github.com/EVgZcQvc8i/vripper-project/commit/4c901b0c36511aadb10bfc35d0bd4b4b2309008f))
+* **core:** prevent database lock ([cdef10a](https://github.com/EVgZcQvc8i/vripper-project/commit/cdef10a59efb94d5bd9a1e9458af37effdbaa132))
+* **core:** status ordering issue ([51ccc45](https://github.com/EVgZcQvc8i/vripper-project/commit/51ccc45c444766730275dd955b8c3a14b0f2d79b))
+* **gui:** fix some leaks ([ea0deb6](https://github.com/EVgZcQvc8i/vripper-project/commit/ea0deb67ec3503eeb0382979d8b176cb9f6110c5))
+* **gui:** macos windows size issue ([2dab922](https://github.com/EVgZcQvc8i/vripper-project/commit/2dab92200962dc591d995690663127731bd3fca8)), closes [#379](https://github.com/EVgZcQvc8i/vripper-project/issues/379)
+* **gui:** provide platform specific gui jar ([76164b9](https://github.com/EVgZcQvc8i/vripper-project/commit/76164b91fde3500246feb2ea604fcddfb1bb6b75))
+* **imx:** support new website layout ([cf64a9c](https://github.com/EVgZcQvc8i/vripper-project/commit/cf64a9cfbc19707e46010a95c04a1db2d6e6facb))
+
 ## [7.1.0](https://github.com/dev-claw/vripper-project/compare/7.0.0...7.1.0) (2026-11-27)
 
 
